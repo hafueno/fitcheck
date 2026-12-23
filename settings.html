@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,14 +9,14 @@
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/pages.css" />
 </head>
+
 <body>
   <header class="topbar">
-    <a href="index.html" class="app-name">FitCheck</a>
-    <nav class="nav-links" aria-label="Primary navigation">
+    <a class="app-name" href="index.html">FitCheck</a>
+    <nav class="nav-links" aria-label="Primary">
       <a href="index.html">Home</a>
       <a href="wardrobe.html">Wardrobe</a>
-      <a href="avatar.html">Avatar</a>
-      <a href="settings.html" aria-current="page">Settings</a>
+      <a href="settings.html">Settings</a>
     </nav>
   </header>
 
@@ -35,16 +36,8 @@
             <p class="setting-desc">City used for the iPhone weather card on Home</p>
           </div>
           <div class="location-picker">
-            <input
-              type="text"
-              id="location-input"
-              class="text-input"
-              value="Port Chester, New York"
-              autocomplete="off"
-              placeholder="Search city or ZIP..."
-              aria-autocomplete="list"
-              aria-controls="location-dropdown"
-            />
+            <input type="text" id="location-input" class="text-input" value="Port Chester, New York" autocomplete="off"
+              placeholder="Search city or ZIP..." aria-autocomplete="list" aria-controls="location-dropdown" />
             <ul id="location-dropdown" class="location-dropdown" role="listbox" hidden></ul>
           </div>
         </div>
@@ -134,4 +127,5 @@
   <script src="js/theme.js"></script>
   <script src="js/weather.js"></script>
 </body>
+
 </html>
