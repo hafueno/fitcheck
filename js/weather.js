@@ -124,7 +124,6 @@ async function searchLocations(query) {
   return { results: [], isSuggestion: false };
 }
 
-// 1. Live Clock in the selected location's timezone
 function updateClock(timeZone = DEFAULT_PLACE.timezone) {
   const clockEl = document.querySelector(".status-time");
   if (!clockEl) return;
@@ -147,7 +146,6 @@ function updateClock(timeZone = DEFAULT_PLACE.timezone) {
   }
 }
 
-// 2. Home Page: Load Weather + sync timezone clock + temperature unit
 async function loadWeather() {
   const locationEl = document.querySelector(".location-value");
   const tempEl = document.querySelector(".temp-hero");
@@ -203,7 +201,6 @@ async function loadWeather() {
   }
 }
 
-// 3. Settings Page: Live Dropdown + Misspelling Suggestions + Unit & Place Save
 function initSettingsPage() {
   const input = document.getElementById("location-input");
   const dropdown = document.getElementById("location-dropdown");

@@ -26,7 +26,6 @@
     </div>
 
     <div class="settings-stack">
-      <!-- Weather & Location -->
       <section class="settings-card" aria-labelledby="weather-heading">
         <h2 id="weather-heading">Weather &amp; Location</h2>
 
@@ -35,19 +34,19 @@
             <label for="location-input">Default Location</label>
             <p class="setting-desc">City used for the iPhone weather card on Home</p>
           </div>
-            <div class="location-picker">
-                <input
-                    type="text"
-                    id="location-input"
-                    class="text-input"
-                    value="Port Chester, New York"
-                    autocomplete="off"
-                    placeholder="Search city or ZIP..."
-                    aria-autocomplete="list"
-                    aria-controls="location-dropdown"
-                />
-                <ul id="location-dropdown" class="location-dropdown" role="listbox" hidden></ul>
-            </div>
+          <div class="location-picker">
+            <input
+              type="text"
+              id="location-input"
+              class="text-input"
+              value="Port Chester, New York"
+              autocomplete="off"
+              placeholder="Search city or ZIP..."
+              aria-autocomplete="list"
+              aria-controls="location-dropdown"
+            />
+            <ul id="location-dropdown" class="location-dropdown" role="listbox" hidden></ul>
+          </div>
         </div>
 
         <div class="setting-row">
@@ -62,7 +61,6 @@
         </div>
       </section>
 
-      <!-- Appearance -->
       <section class="settings-card" aria-labelledby="appearance-heading">
         <h2 id="appearance-heading">Appearance</h2>
 
@@ -86,7 +84,6 @@
         </div>
       </section>
 
-      <!-- Outfit Preferences -->
       <section class="settings-card" aria-labelledby="outfit-heading">
         <h2 id="outfit-heading">Outfit Preferences</h2>
 
@@ -107,7 +104,6 @@
         </div>
       </section>
 
-      <!-- Data -->
       <section class="settings-card" aria-labelledby="data-heading">
         <h2 id="data-heading">Data &amp; Reset</h2>
 
@@ -134,6 +130,8 @@
       <a href="avatar.html">Avatar</a>
     </nav>
   </footer>
+
+  <script src="js/theme.js"></script>
   <script src="js/weather.js"></script>
 </body>
 </html>

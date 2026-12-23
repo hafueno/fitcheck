@@ -11,6 +11,7 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
   background: var(--color-bg);
   color: var(--color-text);
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 /* Header & Footer */
@@ -21,19 +22,24 @@ body {
   align-items: center;
   gap: 1rem;
   padding: 0.85rem 1.5rem;
-  background: var(--color-navy-900);
-  color: #ffffff;
+  background: var(--color-bar-bg);
+  color: var(--color-bar-text);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .bottombar {
   margin-top: auto;
+  border-bottom: none;
+  border-top: 1px solid var(--color-border);
 }
 
 .app-name {
-  font-weight: 700;
-  font-size: 1.05rem;
+  font-weight: 800;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   text-decoration: none;
-  color: #ffffff;
+  color: var(--color-bar-text);
 }
 
 .nav-links {
@@ -45,6 +51,8 @@ body {
 .nav-links a {
   text-decoration: none;
   color: rgba(255, 255, 255, 0.85);
+  font-size: 0.9rem;
+  font-weight: 500;
   padding-bottom: 0.15rem;
   transition: color 0.15s ease, border-color 0.15s ease;
 }
@@ -68,15 +76,15 @@ body {
   padding: 1rem 0.5rem;
 }
 
-/* iPhone Outer Shell (rounded corners kept) */
+/* iPhone Outer Shell */
 .iphone-frame {
   width: 100%;
   max-width: 375px;
   min-height: 680px;
   padding: 12px;
   border-radius: 48px;
-  background: linear-gradient(145deg, #16325b, var(--color-navy-900));
-  box-shadow: 0 20px 45px rgba(11, 29, 58, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.18);
+  background: var(--color-iphone-shell);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.18);
   display: flex;
 }
 
@@ -161,14 +169,14 @@ body {
 .weather-pill {
   font-size: 0.78rem;
   font-weight: 500;
-  color: var(--color-navy-900);
+  color: #0b1d3a;
   background: rgba(255, 255, 255, 0.72);
   backdrop-filter: blur(8px);
   padding: 0.35rem 0.75rem;
   border-radius: 999px;
 }
 
-/* Right Outfit Stage (unboxed) */
+/* Right Outfit Stage */
 .outfit-stage {
   width: 100%;
   height: 100%;
@@ -192,7 +200,7 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  color: var(--color-navy-900);
+  color: var(--color-text);
   font-weight: 500;
   cursor: pointer;
 }
@@ -205,29 +213,27 @@ body {
   flex: 1;
 }
 
-/* Borderless / boxless arrows */
 .arrow-btn {
   background: none;
   border: none;
   padding: 0.5rem 0.75rem;
   font-size: 2rem;
   line-height: 1;
-  color: var(--color-navy-900);
+  color: var(--color-text);
   cursor: pointer;
   transition: color 0.15s ease, transform 0.15s ease;
 }
 
 .arrow-btn:hover {
-  color: var(--color-navy-700);
+  color: var(--color-accent-text);
   transform: scale(1.1);
 }
 
 .arrow-btn:focus-visible {
-  outline: 2px solid var(--color-navy-800);
+  outline: 2px solid var(--color-accent);
   outline-offset: 4px;
 }
 
-/* Unboxed avatar preview area */
 .character-box {
   min-height: 420px;
   height: 100%;
