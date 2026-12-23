@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitCheck — My Wardrobe</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="app-name">FitCheck</a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="wardrobe.html" aria-current="page">Wardrobe</a>
+      <a href="avatar.html">Avatar</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
+
+  <main class="wardrobe-page">
+    <!-- Top Section: Closet with Hangers -->
+    <section class="closet-section" aria-label="Closet rack view">
+      <div class="section-heading">
+        <h1>My Wardrobe</h1>
+        <p class="subtitle">Closet Overview</p>
+      </div>
+
+      <div class="closet-rail-wrap">
+        <div class="closet-rail" aria-hidden="true"></div>
+        <div class="hanger-row">
+          <div class="hanger-item">
+            <div class="hanger-hook" aria-hidden="true"></div>
+            <div class="garment-card">Denim Jacket</div>
+          </div>
+          <div class="hanger-item">
+            <div class="hanger-hook" aria-hidden="true"></div>
+            <div class="garment-card">Navy Hoodie</div>
+          </div>
+          <div class="hanger-item">
+            <div class="hanger-hook" aria-hidden="true"></div>
+            <div class="garment-card">White Tee</div>
+          </div>
+          <div class="hanger-item">
+            <div class="hanger-hook" aria-hidden="true"></div>
+            <div class="garment-card">Oxford Shirt</div>
+          </div>
+          <div class="hanger-item">
+            <div class="hanger-hook" aria-hidden="true"></div>
+            <div class="garment-card">Chino Pants</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Section: Category Grid with + Button -->
+    <section class="inventory-section" aria-label="Wardrobe categories">
+      <div class="inventory-toolbar">
+        <button type="button" class="add-item-btn" aria-label="Add clothing item">
+          <span class="plus-icon" aria-hidden="true">+</span>
+          <span>Add Item</span>
+        </button>
+
+        <div class="category-tabs" aria-label="Clothing categories">
+          <button type="button" class="cat-tab is-active">All</button>
+          <button type="button" class="cat-tab">Jackets</button>
+          <button type="button" class="cat-tab">Hoodies / Outerwear</button>
+          <button type="button" class="cat-tab">Shirts</button>
+          <button type="button" class="cat-tab">Button-ups</button>
+          <button type="button" class="cat-tab">Pants</button>
+          <button type="button" class="cat-tab">Shorts</button>
+          <button type="button" class="cat-tab">Shoes</button>
+          <button type="button" class="cat-tab">Accessories</button>
+        </div>
+      </div>
+
+      <div class="category-groups">
+        <div class="category-block">
+          <h2>Jackets</h2>
+          <div class="wardrobe-grid">
+            <div class="item-box">Denim Jacket</div>
+            <div class="item-box empty-slot">+ Add Jacket</div>
+          </div>
+        </div>
+
+        <div class="category-block">
+          <h2>Hoodies / Outerwear</h2>
+          <div class="wardrobe-grid">
+            <div class="item-box">Navy Hoodie</div>
+            <div class="item-box empty-slot">+ Add Hoodie</div>
+          </div>
+        </div>
+
+        <div class="category-block">
+          <h2>Shirts</h2>
+          <div class="wardrobe-grid">
+            <div class="item-box">White Tee</div>
+            <div class="item-box">Black Tank</div>
+            <div class="item-box empty-slot">+ Add Shirt</div>
+          </div>
+        </div>
+
+        <div class="category-block">
+          <h2>Button-ups</h2>
+          <div class="wardrobe-grid">
+            <div class="item-box">Oxford Shirt</div>
+            <div class="item-box empty-slot">+ Add Button-up</div>
+          </div>
+        </div>
+
+        <div class="category-block">
+          <h2>Pants</h2>
+          <div class="wardrobe-grid">
+            <div class="item-box">Chino Pants</div>
+            <div class="item-box empty-slot">+ Add Pants</div>
+          </div>
+        </div>
+
+        <div class="category-block">
+          <h2>Shorts</h2>
+          <div class="wardrobe-grid">
+            <div class="item-box empty-slot">+ Add Shorts</div>
+          </div>
+        </div>
+
+        <div class="category-block">
+          <h2>Shoes</h2>
+          <div class="wardrobe-grid">
+            <div class="item-box">White Sneakers</div>
+            <div class="item-box empty-slot">+ Add Shoes</div>
+          </div>
+        </div>
+
+        <div class="category-block">
+          <h2>Accessories</h2>
+          <div class="wardrobe-grid">
+            <div class="item-box">Navy Cap</div>
+            <div class="item-box empty-slot">+ Add Accessory</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottombar">
+    <span class="app-name">FitCheck</span>
+    <nav class="nav-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="wardrobe.html">Wardrobe</a>
+      <a href="avatar.html">Avatar</a>
+    </nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitCheck — My Avatar</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="app-name">FitCheck</a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="wardrobe.html">Wardrobe</a>
+      <a href="avatar.html" aria-current="page">Avatar</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
+
+  <main class="avatar-page">
+    <div class="section-heading">
+      <h1>My Avatar</h1>
+      <p class="subtitle">Customize your FitCheck preview model</p>
+    </div>
+
+    <div class="avatar-layout">
+      <!-- Left: Preview Stage -->
+      <section class="avatar-preview-card" aria-label="Avatar preview">
+        <div class="avatar-canvas">
+          <div class="avatar-placeholder-figure">
+            <span>3D / 2D Avatar Preview</span>
+            <p class="hint">Drag to rotate (coming later)</p>
+          </div>
+        </div>
+
+        <div class="view-controls" aria-label="Preview angle">
+          <button type="button" class="view-btn is-active">Front</button>
+          <button type="button" class="view-btn">Side</button>
+          <button type="button" class="view-btn">Back</button>
+        </div>
+      </section>
+
+      <!-- Right: Customization Panel -->
+      <section class="avatar-controls-card" aria-label="Avatar customization options">
+        <div class="custom-tabs" role="tablist" aria-label="Customization categories">
+          <button type="button" class="cat-tab is-active" role="tab" aria-selected="true">Body</button>
+          <button type="button" class="cat-tab" role="tab" aria-selected="false">Hair</button>
+          <button type="button" class="cat-tab" role="tab" aria-selected="false">Skin Tone</button>
+          <button type="button" class="cat-tab" role="tab" aria-selected="false">Face</button>
+        </div>
+
+        <div class="control-group">
+          <label for="height-range">Height</label>
+          <input type="range" id="height-range" min="150" max="200" value="170" />
+        </div>
+
+        <div class="control-group">
+          <span class="control-label">Build</span>
+          <div class="option-grid">
+            <button type="button" class="option-pill is-active">Standard</button>
+            <button type="button" class="option-pill">Slim</button>
+            <button type="button" class="option-pill">Athletic</button>
+            <button type="button" class="option-pill">Broad</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <span class="control-label">Skin Tone</span>
+          <div class="swatch-row">
+            <button type="button" class="swatch" style="background: #f5d7c4;" aria-label="Tone 1"></button>
+            <button type="button" class="swatch is-active" style="background: #e2b596;" aria-label="Tone 2"></button>
+            <button type="button" class="swatch" style="background: #c68d65;" aria-label="Tone 3"></button>
+            <button type="button" class="swatch" style="background: #9c6443;" aria-label="Tone 4"></button>
+            <button type="button" class="swatch" style="background: #6b412a;" aria-label="Tone 5"></button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <span class="control-label">Hairstyle</span>
+          <div class="option-grid">
+            <button type="button" class="option-pill">Short</button>
+            <button type="button" class="option-pill is-active">Medium</button>
+            <button type="button" class="option-pill">Curly</button>
+            <button type="button" class="option-pill">Long</button>
+          </div>
+        </div>
+
+        <div class="avatar-actions">
+          <button type="button" class="secondary-btn">Reset</button>
+          <button type="button" class="primary-btn">Save Avatar</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="bottombar">
+    <span class="app-name">FitCheck</span>
+    <nav class="nav-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="wardrobe.html">Wardrobe</a>
+      <a href="avatar.html">Avatar</a>
+    </nav>
+  </footer>
+</body>
+</html>

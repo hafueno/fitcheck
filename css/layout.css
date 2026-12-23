@@ -1,0 +1,253 @@
+/* css/layout.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Header & Footer */
+.topbar,
+.bottombar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 1.5rem;
+  background: var(--color-navy-900);
+  color: #ffffff;
+}
+
+.bottombar {
+  margin-top: auto;
+}
+
+.app-name {
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.85);
+  padding-bottom: 0.15rem;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+/* Main Home Layout */
+.home-grid {
+  display: grid;
+  grid-template-columns: minmax(340px, 400px) minmax(360px, 1.6fr);
+  gap: 2.25rem;
+  align-items: center;
+  justify-items: center;
+  width: min(94%, 1400px);
+  flex: 1;
+  margin: 1.5rem auto;
+  padding: 1rem 0.5rem;
+}
+
+/* iPhone Outer Shell (rounded corners kept) */
+.iphone-frame {
+  width: 100%;
+  max-width: 375px;
+  min-height: 680px;
+  padding: 12px;
+  border-radius: 48px;
+  background: linear-gradient(145deg, #16325b, var(--color-navy-900));
+  box-shadow: 0 20px 45px rgba(11, 29, 58, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.18);
+  display: flex;
+}
+
+/* Apple Weather Screen */
+.iphone-screen {
+  flex: 1;
+  border-radius: 38px;
+  padding: 0.95rem 1.25rem 1.5rem;
+  background: linear-gradient(180deg, #2d6cb4 0%, #5b9bd5 48%, #e8eef6 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.iphone-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.dynamic-island {
+  width: 86px;
+  height: 22px;
+  border-radius: 999px;
+  background: #091324;
+}
+
+.apple-weather-hero {
+  text-align: center;
+  margin: auto 0;
+  padding: 1rem 0;
+}
+
+.location-label {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.location-value {
+  margin: 0.2rem 0 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.temp-hero {
+  font-size: 5rem;
+  font-weight: 200;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin: 0.25rem 0;
+}
+
+.condition-text {
+  margin: 0.4rem 0 0.2rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  opacity: 0.95;
+}
+
+.temp-range {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  opacity: 0.92;
+}
+
+/* Rounded Weather Detail Pills */
+.weather-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.weather-pill {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--color-navy-900);
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(8px);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+}
+
+/* Right Outfit Stage (unboxed) */
+.outfit-stage {
+  width: 100%;
+  height: 100%;
+  padding: 0.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.outfit-toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-self: flex-start;
+  min-width: 180px;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  color: var(--color-navy-900);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.carousel-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+/* Borderless / boxless arrows */
+.arrow-btn {
+  background: none;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--color-navy-900);
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.arrow-btn:hover {
+  color: var(--color-navy-700);
+  transform: scale(1.1);
+}
+
+.arrow-btn:focus-visible {
+  outline: 2px solid var(--color-navy-800);
+  outline-offset: 4px;
+}
+
+/* Unboxed avatar preview area */
+.character-box {
+  min-height: 420px;
+  height: 100%;
+  color: var(--color-text-muted);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .iphone-frame {
+    min-height: 580px;
+  }
+
+  .character-box {
+    min-height: 300px;
+  }
+}

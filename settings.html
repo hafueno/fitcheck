@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitCheck — Settings</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="app-name">FitCheck</a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="wardrobe.html">Wardrobe</a>
+      <a href="avatar.html">Avatar</a>
+      <a href="settings.html" aria-current="page">Settings</a>
+    </nav>
+  </header>
+
+  <main class="settings-page">
+    <div class="section-heading">
+      <h1>Settings</h1>
+      <p class="subtitle">Manage your location, display, and FitCheck preferences</p>
+    </div>
+
+    <div class="settings-stack">
+      <!-- Weather & Location -->
+      <section class="settings-card" aria-labelledby="weather-heading">
+        <h2 id="weather-heading">Weather &amp; Location</h2>
+
+        <div class="setting-row">
+          <div class="setting-info">
+            <label for="location-input">Default Location</label>
+            <p class="setting-desc">City used for the iPhone weather card on Home</p>
+          </div>
+          <input type="text" id="location-input" class="text-input" value="Port Chester, NY" />
+        </div>
+
+        <div class="setting-row">
+          <div class="setting-info">
+            <span class="setting-label">Temperature Units</span>
+            <p class="setting-desc">Display temperatures in Fahrenheit or Celsius</p>
+          </div>
+          <div class="segmented-control" role="group" aria-label="Temperature units">
+            <button type="button" class="seg-btn is-active">°F</button>
+            <button type="button" class="seg-btn">°C</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Appearance -->
+      <section class="settings-card" aria-labelledby="appearance-heading">
+        <h2 id="appearance-heading">Appearance</h2>
+
+        <div class="setting-row">
+          <div class="setting-info">
+            <span class="setting-label">Theme</span>
+            <p class="setting-desc">Choose your preferred FitCheck look</p>
+          </div>
+          <div class="segmented-control" role="group" aria-label="Theme">
+            <button type="button" class="seg-btn is-active">Light</button>
+            <button type="button" class="seg-btn">Dark</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div class="setting-info">
+            <label for="status-time-toggle">Show Live Clock</label>
+            <p class="setting-desc">Display the current time inside the weather frame</p>
+          </div>
+          <input type="checkbox" id="status-time-toggle" class="toggle-switch" checked />
+        </div>
+      </section>
+
+      <!-- Outfit Preferences -->
+      <section class="settings-card" aria-labelledby="outfit-heading">
+        <h2 id="outfit-heading">Outfit Preferences</h2>
+
+        <div class="setting-row">
+          <div class="setting-info">
+            <label for="hats-default">Include Hats by Default</label>
+            <p class="setting-desc">Turn on the Hats toggle automatically on Home</p>
+          </div>
+          <input type="checkbox" id="hats-default" class="toggle-switch" />
+        </div>
+
+        <div class="setting-row">
+          <div class="setting-info">
+            <label for="acc-default">Include Accessories by Default</label>
+            <p class="setting-desc">Turn on the Accessories toggle automatically on Home</p>
+          </div>
+          <input type="checkbox" id="acc-default" class="toggle-switch" />
+        </div>
+      </section>
+
+      <!-- Data -->
+      <section class="settings-card" aria-labelledby="data-heading">
+        <h2 id="data-heading">Data &amp; Reset</h2>
+
+        <div class="setting-row">
+          <div class="setting-info">
+            <span class="setting-label">Clear Saved Preferences</span>
+            <p class="setting-desc">Reset local wardrobe and avatar settings back to defaults</p>
+          </div>
+          <button type="button" class="secondary-btn">Reset App</button>
+        </div>
+      </section>
+
+      <div class="settings-actions">
+        <button type="button" class="primary-btn">Save Changes</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bottombar">
+    <span class="app-name">FitCheck</span>
+    <nav class="nav-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="wardrobe.html">Wardrobe</a>
+      <a href="avatar.html">Avatar</a>
+    </nav>
+  </footer>
+</body>
+</html>

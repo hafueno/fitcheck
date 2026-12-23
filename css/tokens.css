@@ -1,0 +1,20 @@
+:root {
+  /* Brand & Accent (Navy) */
+  --color-navy-900: #0b1d3a;  /* Primary text / strong headers */
+  --color-navy-800: #132c56;  /* Buttons, active states, accents */
+  --color-navy-700: #1f4178;  /* Hover states */
+  --color-navy-100: #e8eef6;  /* Soft tint for hover/toggle rows */
+
+  /* Neutrals (White & Cool Grays) */
+  --color-bg: #f6f8fb;        /* Page background (soft off-white) */
+  --color-surface: #ffffff;   /* Cards & panels */
+  --color-border: #cfd9e8;    /* Subtle cool borders */
+  --color-text: #0f1f38;      /* Main body text */
+  --color-text-muted: #526582;/* Secondary labels */
+
+  /* Shape & Spacing */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 2px 8px rgba(11, 29, 58, 0.06);
+}
