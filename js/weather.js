@@ -135,7 +135,9 @@ function updateClock(timeZone = DEFAULT_PLACE.timezone) {
       hour: "numeric",
       minute: "2-digit",
       hour12: true
-    }).format(new Date()).replace(/\s?(AM|PM)$/i, "");
+    })
+      .format(new Date())
+      .replace(/\s?(AM|PM)$/i, "");
   } catch {
     const now = new Date();
     let hours = now.getHours();
@@ -145,7 +147,7 @@ function updateClock(timeZone = DEFAULT_PLACE.timezone) {
   }
 }
 
-// 2. Home Page: Load Weather + sync timezone clock
+// 2. Home Page: Load Weather + sync timezone clock + temperature unit
 async function loadWeather() {
   const locationEl = document.querySelector(".location-value");
   const tempEl = document.querySelector(".temp-hero");
@@ -184,9 +186,9 @@ async function loadWeather() {
     const condition = getWeatherLabel(data.current.weather_code);
 
     locationEl.textContent = place.name;
-    tempEl.textContent = `${currentTemp}°`;
+    tempEl.textContent = `${currentTemp}°${unit}`;
     conditionEl.textContent = condition;
-    rangeEl.textContent = `H: ${highTemp}°  L: ${lowTemp}°`;
+    rangeEl.textContent = `H: ${highTemp}°${unit}  L: ${lowTemp}°${unit}`;
 
     if (pillsEl) {
       pillsEl.innerHTML = `
@@ -201,7 +203,7 @@ async function loadWeather() {
   }
 }
 
-// 3. Settings Page: Live Dropdown + Misspelling Suggestions + Save
+// 3. Settings Page: Live Dropdown + Misspelling Suggestions + Unit & Place Save
 function initSettingsPage() {
   const input = document.getElementById("location-input");
   const dropdown = document.getElementById("location-dropdown");
@@ -221,6 +223,8 @@ function initSettingsPage() {
     btn.addEventListener("click", () => {
       unitButtons.forEach((b) => b.classList.remove("is-active"));
       btn.classList.add("is-active");
+      const chosenUnit = btn.textContent.includes("C") ? "C" : "F";
+      localStorage.setItem("fitcheck_unit", chosenUnit);
     });
   });
 
@@ -349,4 +353,14 @@ document.addEventListener("DOMContentLoaded", () => {
   setInterval(() => updateClock(getSavedPlace().timezone), 30000);
   loadWeather();
   initSettingsPage();
+});
+
+window.addEventListener("pageshow", () => {
+  loadWeather();
+});
+
+window.addEventListener("storage", (e) => {
+  if (e.key === "fitcheck_unit" || e.key === "fitcheck_place") {
+    loadWeather();
+  }
 });
