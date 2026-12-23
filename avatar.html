@@ -1,141 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FitCheck — My Avatar</title>
-    <link rel="stylesheet" href="css/tokens.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/pages.css" />
-</head>
-
-<body>
-    <header class="topbar">
-        <a href="index.html" class="app-name">FitCheck</a>
-        <nav class="nav-links" aria-label="Primary navigation">
-            <a href="index.html">Home</a>
-            <a href="wardrobe.html">Wardrobe</a>
-            <a href="avatar.html" aria-current="page">Avatar</a>
-            <a href="settings.html">Settings</a>
-        </nav>
-    </header>
-
-    <main class="avatar-page">
-        <div class="section-heading">
-            <h1>My Avatar</h1>
-            <p class="subtitle">Drag the 3D manhwa model to rotate and customize features live</p>
-        </div>
-
-        <div class="avatar-layout">
-            <section class="avatar-preview-card" aria-label="Avatar preview">
-                <div id="avatar-3d-stage" class="avatar-canvas" aria-label="Interactive 3D manhwa avatar"></div>
-
-                <div class="view-controls" aria-label="Preview angle">
-                    <button type="button" class="view-btn is-active" data-view="front">Front</button>
-                    <button type="button" class="view-btn" data-view="side">Side</button>
-                    <button type="button" class="view-btn" data-view="back">Back</button>
-                </div>
-            </section>
-
-            <section class="avatar-controls-card" aria-label="Avatar customization options">
-                <div class="custom-tabs" role="tablist" aria-label="Customization categories">
-                    <button type="button" class="cat-tab is-active" data-section="body" role="tab"
-                        aria-selected="true">Body</button>
-                    <button type="button" class="cat-tab" data-section="hair" role="tab"
-                        aria-selected="false">Hair</button>
-                    <button type="button" class="cat-tab" data-section="skin" role="tab" aria-selected="false">Skin
-                        Tone</button>
-                    <button type="button" class="cat-tab" data-section="face" role="tab"
-                        aria-selected="false">Face</button>
-                </div>
-
-                <div class="control-group" data-group="body">
-                    <label for="height-range">Height (<span id="height-readout">175</span> cm)</label>
-                    <input type="range" id="height-range" min="155" max="195" value="175" />
-                </div>
-
-                <div class="control-group" data-group="body">
-                    <span class="control-label">Build</span>
-                    <div class="option-grid" id="build-options">
-                        <button type="button" class="option-pill is-active" data-build="standard">Standard</button>
-                        <button type="button" class="option-pill" data-build="slim">Slim</button>
-                        <button type="button" class="option-pill" data-build="athletic">Athletic</button>
-                        <button type="button" class="option-pill" data-build="broad">Broad</button>
-                    </div>
-                </div>
-
-                <div class="control-group" data-group="skin">
-                    <span class="control-label">Skin Tone</span>
-                    <div class="swatch-row" id="skin-swatches">
-                        <button type="button" class="swatch" style="background: #fce3d4;" data-skin="#fce3d4"
-                            aria-label="Fair"></button>
-                        <button type="button" class="swatch is-active" style="background: #f2cbb4;" data-skin="#f2cbb4"
-                            aria-label="Light"></button>
-                        <button type="button" class="swatch" style="background: #dfa988;" data-skin="#dfa988"
-                            aria-label="Warm"></button>
-                        <button type="button" class="swatch" style="background: #b87c5a;" data-skin="#b87c5a"
-                            aria-label="Tan"></button>
-                        <button type="button" class="swatch" style="background: #7b4b32;" data-skin="#7b4b32"
-                            aria-label="Deep"></button>
-                    </div>
-                </div>
-
-                <div class="control-group" data-group="hair">
-                    <span class="control-label">Hairstyle</span>
-                    <div class="option-grid" id="hair-options">
-                        <button type="button" class="option-pill is-active" data-hair="messy">Messy Layered</button>
-                        <button type="button" class="option-pill" data-hair="wolfcut">Wolf Cut</button>
-                        <button type="button" class="option-pill" data-hair="sidepart">Soft Part</button>
-                        <button type="button" class="option-pill" data-hair="spiky">Tousled Crop</button>
-                    </div>
-                </div>
-
-                <div class="control-group" data-group="hair">
-                    <span class="control-label">Hair Color</span>
-                    <div class="swatch-row" id="hair-colors">
-                        <button type="button" class="swatch is-active" style="background: #23202a;"
-                            data-hair-color="#23202a" aria-label="Ink Black"></button>
-                        <button type="button" class="swatch" style="background: #c896a5;" data-hair-color="#c896a5"
-                            aria-label="Rose Ash"></button>
-                        <button type="button" class="swatch" style="background: #5c3d2e;" data-hair-color="#5c3d2e"
-                            aria-label="Chestnut"></button>
-                        <button type="button" class="swatch" style="background: #8b0015;" data-hair-color="#8b0015"
-                            aria-label="Crimson"></button>
-                        <button type="button" class="swatch" style="background: #d8c7a3;" data-hair-color="#d8c7a3"
-                            aria-label="Ash Blonde"></button>
-                    </div>
-                </div>
-
-                <div class="control-group" data-group="face">
-                    <span class="control-label">Expression &amp; Eyewear</span>
-                    <div class="option-grid" id="face-options">
-                        <button type="button" class="option-pill is-active" data-expression="calm">Calm Manhwa</button>
-                        <button type="button" class="option-pill" data-expression="smirk">Soft Smirk</button>
-                        <button type="button" class="option-pill" data-accessory="glasses">Thin Glasses</button>
-                        <button type="button" class="option-pill" data-accessory="none">No Glasses</button>
-                    </div>
-                </div>
-
-                <div class="avatar-actions">
-                    <button type="button" class="secondary-btn" id="reset-avatar-btn">Reset</button>
-                    <button type="button" class="primary-btn" id="save-avatar-btn">Save Avatar</button>
-                </div>
-            </section>
-        </div>
-    </main>
-
-    <footer class="bottombar">
-        <span class="app-name">FitCheck</span>
-        <nav class="nav-links" aria-label="Footer navigation">
-            <a href="index.html">Home</a>
-            <a href="wardrobe.html">Wardrobe</a>
-            <a href="avatar.html">Avatar</a>
-        </nav>
-    </footer>
-
-    <script src="js/theme.js"></script>
-    <script type="importmap">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitCheck — Avatar Customizer</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <script type="importmap">
     {
       "imports": {
         "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
@@ -143,7 +15,77 @@
       }
     }
   </script>
-    <script type="module" src="js/avatar.js"></script>
-</body>
+</head>
+<body class="page-avatar">
+  <header class="topbar">
+    <a class="app-name" href="index.html">FitCheck</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="wardrobe.html">Wardrobe</a>
+      <a href="avatar.html" aria-current="page">Avatar</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
 
+  <main class="avatar-layout">
+    <section class="avatar-stage-panel" aria-label="3D Avatar Preview">
+      <div id="avatar-3d-stage" class="avatar-3d-stage">
+        <p class="stage-loading">Loading 3D avatar...</p>
+      </div>
+
+      <div class="view-controls" role="group" aria-label="Camera Angle">
+        <button type="button" class="view-btn is-active" data-view="front">Front</button>
+        <button type="button" class="view-btn" data-view="side">Side</button>
+        <button type="button" class="view-btn" data-view="back">Back</button>
+      </div>
+    </section>
+
+    <aside class="avatar-controls-panel" aria-label="Avatar Customization Controls">
+      <h1 class="panel-title">Avatar Customizer</h1>
+
+      <div class="control-group">
+        <label for="height-range" class="control-label">
+          Height: <span id="height-readout">175</span> cm
+        </label>
+        <input
+          id="height-range"
+          type="range"
+          min="150"
+          max="200"
+          step="1"
+          value="175"
+        />
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Skin Tone</span>
+        <div id="skin-swatches" class="swatch-group" role="group" aria-label="Skin Tone Swatches">
+          <button type="button" class="swatch is-active" data-skin="#f2cbb4" style="--swatch-color: #f2cbb4;" aria-label="Warm Fair"></button>
+          <button type="button" class="swatch" data-skin="#e4b392" style="--swatch-color: #e4b392;" aria-label="Light Tan"></button>
+          <button type="button" class="swatch" data-skin="#c68b65" style="--swatch-color: #c68b65;" aria-label="Medium"></button>
+          <button type="button" class="swatch" data-skin="#8d583a" style="--swatch-color: #8d583a;" aria-label="Deep"></button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Hair Color</span>
+        <div id="hair-colors" class="swatch-group" role="group" aria-label="Hair Color Swatches">
+          <button type="button" class="swatch is-active" data-hair-color="#23202a" style="--swatch-color: #23202a;" aria-label="Ink Black"></button>
+          <button type="button" class="swatch" data-hair-color="#5b4636" style="--swatch-color: #5b4636;" aria-label="Chestnut"></button>
+          <button type="button" class="swatch" data-hair-color="#cfd5e2" style="--swatch-color: #cfd5e2;" aria-label="Silver"></button>
+          <button type="button" class="swatch" data-hair-color="#283b5b" style="--swatch-color: #283b5b;" aria-label="Midnight Blue"></button>
+        </div>
+      </div>
+
+      <div class="panel-actions">
+        <button type="button" id="reset-avatar-btn" class="btn-secondary">Reset</button>
+        <button type="button" id="save-avatar-btn" class="btn-primary">Save Avatar</button>
+      </div>
+    </aside>
+  </main>
+
+  <script type="module" src="js/nav.js"></script>
+  <script type="module" src="js/theme.js"></script>
+  <script type="module" src="js/avatar.js"></script>
+</body>
 </html>
