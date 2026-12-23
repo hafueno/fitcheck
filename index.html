@@ -1,81 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FitCheck — Home</title>
-  <link rel="stylesheet" href="css/tokens.css" />
-  <link rel="stylesheet" href="css/layout.css" />
-  <link rel="stylesheet" href="css/pages.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitCheck — Home</title>
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/pages.css" />
 </head>
+
 <body>
-  <header class="topbar">
-    <a href="index.html" class="app-name">FitCheck</a>
-    <nav class="nav-links" aria-label="Primary navigation">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="wardrobe.html">Wardrobe</a>
-      <a href="avatar.html">Avatar</a>
-      <a href="settings.html">Settings</a>
-    </nav>
-  </header>
+    <header class="topbar">
+        <a href="index.html" class="app-name">FitCheck</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="wardrobe.html">Wardrobe</a>
+            <a href="avatar.html">Avatar</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </header>
 
-  <main class="home-grid">
-    <section class="iphone-frame" aria-label="iPhone Weather preview">
-      <div class="iphone-screen">
-        <div class="iphone-status-bar">
-          <span class="status-time">12:31</span>
-          <span class="dynamic-island" aria-hidden="true"></span>
-          <span class="status-icons" aria-hidden="true">5G · 100%</span>
-        </div>
+    <main class="home-grid">
+        <section class="iphone-frame" aria-label="iPhone Weather preview">
+            <div class="iphone-screen">
+                <div class="iphone-status-bar">
+                    <span class="status-time">12:31</span>
+                    <span class="dynamic-island" aria-hidden="true"></span>
+                    <span class="status-icons" aria-hidden="true">5G · 100%</span>
+                </div>
 
-        <div class="apple-weather-hero">
-          <p class="location-label">MY LOCATION</p>
-          <p class="location-value">Port Chester, New York</p>
-          <div class="temp-hero">54°F</div>
-          <p class="condition-text">Light Rain</p>
-          <p class="temp-range">H: 57°F &nbsp; L: 34°F</p>
-        </div>
+                <div class="apple-weather-hero">
+                    <p class="location-label">MY LOCATION</p>
+                    <p class="location-value">Port Chester, New York</p>
+                    <div class="temp-hero">54°F</div>
+                    <p class="condition-text">Light Rain</p>
+                    <p class="temp-range">H: 57°F &nbsp; L: 34°F</p>
+                </div>
 
-        <div class="weather-pills">
-          <span class="weather-pill">Wind: 8 mph</span>
-          <span class="weather-pill">Humidity: 82%</span>
-          <span class="weather-pill">Rain: 35%</span>
-        </div>
-      </div>
-    </section>
+                <div class="weather-pills">
+                    <span class="weather-pill">Wind: 8 mph</span>
+                    <span class="weather-pill">Humidity: 82%</span>
+                    <span class="weather-pill">Rain: 35%</span>
+                </div>
+            </div>
+        </section>
 
-    <section class="outfit-stage" aria-label="Outfit preview">
-      <div class="outfit-toggles">
-        <label class="toggle-row">
-          <span>Hats</span>
-          <input type="checkbox" />
-        </label>
-        <label class="toggle-row">
-          <span>Accessories</span>
-          <input type="checkbox" />
-        </label>
-      </div>
+        <section class="outfit-stage" aria-label="Outfit preview">
+            <div class="outfit-toggles">
+                <label class="toggle-row">
+                    <span>Hats</span>
+                    <input type="checkbox" id="hats-toggle" />
+                </label>
+                <label class="toggle-row">
+                    <span>Accessories</span>
+                    <input type="checkbox" id="acc-toggle" />
+                </label>
+            </div>
 
-      <div class="carousel-row">
-        <button type="button" class="arrow-btn" aria-label="Previous outfit">&lt;</button>
-        <div class="character-box">
-          <span>Avatar / Outfit Preview</span>
-        </div>
-        <button type="button" class="arrow-btn" aria-label="Next outfit">&gt;</button>
-      </div>
-    </section>
-  </main>
+            <div class="carousel-row">
+                <button type="button" class="arrow-btn" aria-label="Previous outfit">&lt;</button>
+                <div class="character-box">
+                    <span>Avatar / Outfit Preview</span>
+                </div>
+                <button type="button" class="arrow-btn" aria-label="Next outfit">&gt;</button>
+            </div>
+        </section>
+    </main>
 
-  <footer class="bottombar">
-    <span class="app-name">FitCheck</span>
-    <nav class="nav-links" aria-label="Footer navigation">
-      <a href="index.html">Home</a>
-      <a href="wardrobe.html">Wardrobe</a>
-      <a href="avatar.html">Avatar</a>
-    </nav>
-  </footer>
+    <footer class="bottombar">
+        <span class="app-name">FitCheck</span>
+        <nav class="nav-links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="wardrobe.html">Wardrobe</a>
+            <a href="avatar.html">Avatar</a>
+        </nav>
+    </footer>
 
-  <script src="js/theme.js"></script>
-  <script src="js/weather.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/weather.js"></script>
 </body>
+
 </html>
