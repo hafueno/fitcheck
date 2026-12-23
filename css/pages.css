@@ -343,9 +343,9 @@
 
 .option-pill:hover,
 .option-pill.is-active {
-  background: var(--color-navy-100);
-  border-color: var(--color-navy-800);
-  color: var(--color-navy-900);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #ffffff;
 }
 
 .swatch-row {
@@ -513,7 +513,7 @@
 .seg-btn {
   border: none;
   background: transparent;
-  color: var(--color-text-muted);
+  color: var(--color-text);
   padding: 0.35rem 0.9rem;
   border-radius: 999px;
   font-size: 0.85rem;
@@ -523,7 +523,7 @@
 }
 
 .seg-btn.is-active {
-  background: var(--color-navy-900);
+  background: var(--color-accent);
   color: #ffffff;
 }
 
